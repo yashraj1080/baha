@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Team Predators Racing — BAJA SAE student racing team from D.Y. Patil College of Engineering, Pune. National Champions 2020 & Ranked 11th Globally." />
+  <title>Team Predators Racing | BAJA SAE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="logo.png" alt="Predators Racing Logo" />
+        <div class="nav-logo-text">
+          Predators Racing
+          <span>BAJA SAE Team</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#vehicle">Vehicle</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#sponsors">Sponsors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="https://www.linkedin.com/in/team-predators-racing" target="_blank" class="btn btn-primary">
+          Join Us ↗
+        </a>
+      </div>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#achievements" class="mobile-link">Achievements</a>
+    <a href="#vehicle" class="mobile-link">Vehicle</a>
+    <a href="#team" class="mobile-link">Team</a>
+    <a href="#sponsors" class="mobile-link">Sponsors</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">🏁 BAJA SAE Racing Team · Est. 2016</div>
+        <h1 class="hero-title">
+          TEAM<br /><span class="red">PREDATORS</span><br />RACING
+        </h1>
+        <p class="hero-subtitle">D.Y. Patil College of Engineering · Pune</p>
+        <p class="hero-desc">
+          Engineering students who design, build, and race all-terrain off-road buggies
+          in national and international BAJA SAE competitions — driven by precision,
+          simulation, and a relentless hunger to win.
+        </p>
+        <div class="hero-cta">
+          <a href="#achievements" class="btn btn-primary">🏆 Our Achievements</a>
+          <a href="#vehicle" class="btn btn-outline">⚙️ The Machine</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num" data-target="1">0</div>
+            <div class="stat-label">National Title</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="11">0</div>
+            <div class="stat-label">Global Rank (2019)</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="8">0</div>
+            <div class="stat-label">Seasons Competed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="50">0</div>
+            <div class="stat-label">Team Members</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap reveal">
+          <img src="hero.png" alt="Predators Racing Buggy" />
+        </div>
+        <div class="about-text">
+          <span class="about-tag">Who We Are</span>
+          <h2 class="section-title reveal">Built by Engineers.<br />Driven to Win.</h2>
+          <p class="section-sub reveal reveal-delay-1">
+            Team Predators Racing is a passionate group of engineering students from the
+            Department of Mechanical Engineering at D. Y. Patil College of Engineering, Pune.
+            We design, fabricate, and race custom all-terrain vehicles in BAJA SAE — one
+            of the world's most prestigious collegiate engineering competitions.
+          </p>
+          <p class="section-sub reveal reveal-delay-2" style="margin-top: 16px;">
+            Every season, we push boundaries with simulation-first engineering using
+            ANSYS and Altair, ensuring our buggies are lighter, stronger, and faster
+            than ever before.
+          </p>
+          <div class="about-features">
+            <div class="feat-card reveal reveal-delay-1">
+              <div class="feat-icon">🔩</div>
+              <h4>Mechanical Design</h4>
+              <p>Chassis, suspension, and drivetrain optimized for extreme terrain.</p>
+            </div>
+            <div class="feat-card reveal reveal-delay-2">
+              <div class="feat-icon">💻</div>
+              <h4>Simulation-Driven</h4>
+              <p>ANSYS & Altair FEA analysis for structural and fluid optimization.</p>
+            </div>
+            <div class="feat-card reveal reveal-delay-3">
+              <div class="feat-icon">⚡</div>
+              <h4>Electrical Systems</h4>
+              <p>Custom electrical integration for safety and performance.</p>
+            </div>
+            <div class="feat-card reveal reveal-delay-4">
+              <div class="feat-icon">🌍</div>
+              <h4>Global Competitors</h4>
+              <p>Competing at national and international BAJA SAE events.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="ach-header reveal">
+        <span class="section-label">Trophy Cabinet</span>
+        <h2 class="section-title">A Legacy of Victory</h2>
+        <p class="section-sub">
+          From national championships to global podium finishes, Predators Racing has
+          consistently proven that our engineering excellence translates into real-world results.
+        </p>
+      </div>
+      <div class="ach-grid">
+        <div class="ach-card featured reveal reveal-delay-1">
+          <div class="ach-year">2020</div>
+          <div class="ach-icon">🥇</div>
+          <h3>National Champions — BAJA India</h3>
+          <p>
+            Won the overall national championship at BAJA SAE India Season 2020,
+            securing victories in Acceleration, CA, Raftar, and Endurance events.
+          </p>
+          <span class="ach-badge">🏆 National Title</span>
+        </div>
+
+        <div class="ach-card reveal reveal-delay-2">
+          <div class="ach-year">2019</div>
+          <div class="ach-icon">🌍</div>
+          <h3>11th Globally — BAJA USA</h3>
+          <p>
+            Ranked 11th in the world at BAJA SAE USA, competing against hundreds of
+            the top engineering universities from across the globe.
+          </p>
+          <span class="ach-badge">Top 15 Worldwide</span>
+        </div>
+
+        <div class="ach-card reveal reveal-delay-3">
+          <div class="ach-year">2019</div>
+          <div class="ach-icon">⚡</div>
+          <h3>Lightest & Fastest Buggy Globally</h3>
+          <p>
+            Achieved the distinction of building the lightest and fastest BAJA buggy
+            in the world in 2019, a testament to our simulation-driven design process.
+          </p>
+          <span class="ach-badge">World Record</span>
+        </div>
+
+        <div class="ach-card reveal reveal-delay-1">
+          <div class="ach-year">2020</div>
+          <div class="ach-icon">🏎️</div>
+          <h3>Acceleration Event Champions</h3>
+          <p>
+            Dominated the acceleration event at BAJA India 2020, showcasing our
+            powertrain optimization and vehicle setup expertise.
+          </p>
+          <span class="ach-badge">Event Winner</span>
+        </div>
+
+        <div class="ach-card reveal reveal-delay-2">
+          <div class="ach-year">2020</div>
+          <div class="ach-icon">🧠</div>
+          <h3>Endurance Event Champions</h3>
+          <p>
+            Won the grueling Endurance event at BAJA India 2020, proving the
+            reliability and durability of our engineering over long-distance racing.
+          </p>
+          <span class="ach-badge">Endurance Win</span>
+        </div>
+
+        <div class="ach-card reveal reveal-delay-3">
+          <div class="ach-year">Every</div>
+          <div class="ach-icon">📈</div>
+          <h3>Consistent Top Finishes</h3>
+          <p>
+            Consistently ranked among the top teams in India across multiple
+            seasons, building a reputation for technical excellence and team discipline.
+          </p>
+          <span class="ach-badge">Top Ranked India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ VEHICLE ═══════════════════ -->
+  <section id="vehicle" class="section">
+    <div class="container">
+      <div class="vehicle-grid">
+        <div class="vehicle-info">
+          <span class="section-label">The Machine</span>
+          <h2 class="section-title reveal">Engineering <br />Excellence</h2>
+          <p class="section-sub reveal reveal-delay-1">
+            Every component of our BAJA buggy is designed, simulated, and refined
+            using industry-standard tools before a single part is fabricated. We
+            predict dynamic behaviors without costly physical prototyping.
+          </p>
+          <div class="tech-pills reveal reveal-delay-2">
+            <span class="tech-pill">ANSYS</span>
+            <span class="tech-pill">Altair HyperWorks</span>
+            <span class="tech-pill">SolidWorks</span>
+            <span class="tech-pill">FEA Analysis</span>
+            <span class="tech-pill">CFD Simulation</span>
+            <span class="tech-pill">Topology Optimization</span>
+          </div>
+          <div class="vehicle-specs reveal reveal-delay-3">
+            <div class="spec-item">
+              <div class="spec-label">Engine</div>
+              <div class="spec-val">10 <span class="unit">HP Briggs & Stratton</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Vehicle Weight</div>
+              <div class="spec-val">Optimized <span class="unit">Lightest Globally 2019</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Suspension</div>
+              <div class="spec-val">Double <span class="unit">A-Arm</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Drivetrain</div>
+              <div class="spec-val">CVT <span class="unit">4WD All Terrain</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Frame</div>
+              <div class="spec-val">AISI 4130 <span class="unit">Chromoly Steel</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Braking</div>
+              <div class="spec-val">Disc <span class="unit">All Four Wheels</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="vehicle-img-wrap reveal">
+          <img src="hero.png" alt="Predators Racing Buggy" />
+          <div class="vehicle-label">
+            <h4>PR-2025 Season Buggy</h4>
+            <p>BAJA SAE Spec · Simulation Optimized</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TEAM ═══════════════════ -->
+  <section id="team" class="section">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">The People</span>
+        <h2 class="section-title">Meet the Predators</h2>
+        <p class="section-sub">
+          A multidisciplinary team of passionate engineers, each driven by a common goal —
+          to build the fastest, most reliable off-road buggy in the world.
+        </p>
+      </div>
+      <div class="team-grid">
+
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar">👑</div>
+          <div class="team-info">
+            <div class="team-name">Team Captain</div>
+            <div class="team-role">Overall Lead</div>
+            <div class="team-dept">Mechanical Engineering · D.Y. Patil College</div>
+            <div class="team-sub-links">
+              <a href="https://www.linkedin.com/in/team-predators-racing" target="_blank" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar">🔩</div>
+          <div class="team-info">
+            <div class="team-name">Chassis & Frame Lead</div>
+            <div class="team-role">Structural Design</div>
+            <div class="team-dept">FEA Analysis · ANSYS Simulation</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-3">
+          <div class="team-avatar">🔧</div>
+          <div class="team-info">
+            <div class="team-name">Suspension Lead</div>
+            <div class="team-role">Suspension & Dynamics</div>
+            <div class="team-dept">Double A-Arm · Kinematics</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar">⚡</div>
+          <div class="team-info">
+            <div class="team-name">Powertrain Lead</div>
+            <div class="team-role">Engine & Drivetrain</div>
+            <div class="team-dept">CVT Optimization · Engine Tuning</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar">💡</div>
+          <div class="team-info">
+            <div class="team-name">Electronics Lead</div>
+            <div class="team-role">Electrical Systems</div>
+            <div class="team-dept">Safety Systems · Wiring Harness</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-3">
+          <div class="team-avatar">📊</div>
+          <div class="team-info">
+            <div class="team-name">Business & Marketing</div>
+            <div class="team-role">Business Development</div>
+            <div class="team-dept">Sponsorships · Outreach</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar">🖥️</div>
+          <div class="team-info">
+            <div class="team-name">Simulation Lead</div>
+            <div class="team-role">CAE / CFD Analysis</div>
+            <div class="team-dept">Altair · ANSYS · SolidWorks</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar">🛡️</div>
+          <div class="team-info">
+            <div class="team-name">Safety & Compliance</div>
+            <div class="team-role">Rules & Regulations</div>
+            <div class="team-dept">BAJA SAE Rules · Safety Officer</div>
+            <div class="team-sub-links">
+              <a href="#team" title="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SPONSORS ═══════════════════ -->
+  <section id="sponsors" class="section">
+    <div class="container">
+      <div class="reveal sponsors-sub">
+        <span class="section-label">Our Partners</span>
+        <h2 class="section-title">Sponsors & Partners</h2>
+        <p class="section-sub" style="margin: 0 auto;">
+          We are grateful to our sponsors and partners who believe in our mission and
+          support us in building championship-winning vehicles.
+        </p>
+      </div>
+      <div class="sponsors-grid">
+        <div class="sponsor-card reveal reveal-delay-1">
+          <div class="sponsor-icon">🏫</div>
+          <div class="sponsor-tier">Title Sponsor</div>
+          D.Y. Patil College of Engineering
+        </div>
+        <div class="sponsor-card reveal reveal-delay-2">
+          <div class="sponsor-icon">💻</div>
+          <div class="sponsor-tier">Technology</div>
+          ANSYS Inc.
+        </div>
+        <div class="sponsor-card reveal reveal-delay-3">
+          <div class="sponsor-icon">🔬</div>
+          <div class="sponsor-tier">Technology</div>
+          Altair Engineering
+        </div>
+        <div class="sponsor-card reveal reveal-delay-1">
+          <div class="sponsor-icon">⚙️</div>
+          <div class="sponsor-tier">Components</div>
+          Briggs & Stratton
+        </div>
+        <div class="sponsor-card reveal reveal-delay-2">
+          <div class="sponsor-icon">🤝</div>
+          <div class="sponsor-tier">Become a Sponsor</div>
+          Your Brand Here
+        </div>
+        <div class="sponsor-card reveal reveal-delay-3">
+          <div class="sponsor-icon">🤝</div>
+          <div class="sponsor-tier">Partnership</div>
+          SAE International
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Let's Race <br />Together</h2>
+          <p>
+            Whether you're a potential sponsor, a student wanting to join the team,
+            or a fellow engineer eager to collaborate — we'd love to hear from you.
+            Reach out and be part of the Predators legacy.
+          </p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/team-predators-racing" target="_blank" class="contact-link">
+              <div class="contact-link-icon">💼</div>
+              <span>linkedin.com/in/team-predators-racing</span>
+            </a>
+            <a href="mailto:predatorsracing@dyp.edu" class="contact-link">
+              <div class="contact-link-icon">✉️</div>
+              <span>predatorsracing@dyp.edu</span>
+            </a>
+            <a href="#" class="contact-link">
+              <div class="contact-link-icon">📍</div>
+              <span>D.Y. Patil College of Engineering, Pune, India</span>
+            </a>
+            <a href="#" class="contact-link">
+              <div class="contact-link-icon">📱</div>
+              <span>@PredatorsRacing on Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal reveal-delay-2">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Full name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject">
+                <option>Sponsorship Inquiry</option>
+                <option>Join the Team</option>
+                <option>Technical Collaboration</option>
+                <option>Media & Press</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              🚀 Send Message
+            </button>
+            <div class="form-msg" id="formMsg">✅ Message sent! We'll get back to you shortly.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <img src="logo.png" alt="Predators Racing" style="width:36px;height:36px;border-radius:6px;" />
+            <div class="nav-logo-text">
+              Predators Racing
+              <span>BAJA SAE Team</span>
+            </div>
+          </div>
+          <p style="margin-top: 12px; font-size: 0.82rem; color: var(--text-dim);">
+            D.Y. Patil College of Engineering, Pune, India
+          </p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#vehicle">Vehicle</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/team-predators-racing" target="_blank" class="social-btn" title="LinkedIn">💼</a>
+          <a href="#" class="social-btn" title="Instagram">📸</a>
+          <a href="#" class="social-btn" title="YouTube">▶️</a>
+          <a href="#" class="social-btn" title="Facebook">📘</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <span>Team Predators Racing</span>. All rights reserved.</p>
+        <p>Made with ❤️ by the Predators Racing Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
